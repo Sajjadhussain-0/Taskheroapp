@@ -1,36 +1,36 @@
+# University Project - Gamified Task Manager 📱
 
-University Project
-App Overview
-This is an Android application designed to help users manage their daily tasks in a motivating and interactive way. The application introduces "gamification" elements, allowing users to earn points (score) for each completed task, turning productivity into a personal challenge.
+## 📖 App Overview
+This is an Android application designed to help users manage their daily tasks in a motivating and interactive way. The application introduces **"gamification"** elements, allowing users to earn points (score) for each completed task, turning productivity into a personal challenge.
 
-Key Features
-User Registration & Login:
+---
 
-Secure user registration with name, email, password, and profile picture.
+## ✨ Key Features
 
-Login system with password hashing for security.
+### 1. User Authentication 🔐
+* **Registration:** Secure sign-up process requiring name, email, password, and a profile picture.
+* **Login:** Secure login system using email and password (with password hashing for security).
 
-Gamified Task Management:
+### 2. Gamified Task Management 🎮
+* **Create Tasks:** Add new tasks with titles, descriptions, and specific due dates/times.
+* **Edit & Delete:** Manage your task list by editing details or removing unwanted items.
+* **Score System:** Users earn points instantly when they mark a task as **"Completed"**.
 
-Create new tasks with titles, descriptions, and due dates/times.
+### 3. Profile System 👤
+* Each user has a dedicated profile displaying:
+    * Profile Photo
+    * Name
+    * **Total Accumulated Score**
 
-Edit task details or delete unwanted tasks.
+### 4. Smart Notifications 🔔
+* The app utilizes **Alarm Manager** and device notifications to remind users of upcoming task deadlines, ensuring nothing is missed.
 
-Score System: Users earn points when they mark a task as "Completed."
+### 5. Task Organization 📂
+* Clean and separate views for **"Pending"** and **"Completed"** tasks to keep the interface organized.
 
-Profile System:
+---
 
-Each user has a personal profile displaying their photo, name, and total accumulated score.
-
-Users can view and edit their profile information.
-
-Smart Notifications:
-
-The app uses alarms and device notifications to remind users of upcoming task deadlines.
-
-Task Organization:
-
-Separate views for "Pending" and "Completed" tasks for better management.
-
-Developed by:
-Sajjad Hussain 5th Semester
+## 👨‍💻 Developed By
+**Sajjad Hussain**
+5th Semester
+BS Software Engineering
