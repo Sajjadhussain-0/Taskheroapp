@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Wide -->
+    <string name="app_name">TaskHero</string>
+
+    <!-- Comum / Genérico -->
+    <string name="common_label_email">E-mail</string>
+    <string name="common_label_password">Senha</string>
+    <string name="common_label_name">Nome</string>
+    <string name="common_label_title">Título</string>
+    <string name="common_label_description">Descrição</string>
+    <string name="common_action_delete">Excluir</string>
+    <string name="common_action_cancel">Cancelar</string>
+    <string name="common_action_save_changes">Salvar Alterações</string>
+    <string name="common_error_user_not_found">Erro: Usuário não encontrado. Por favor, tente fazer login novamente</string>
+
+    <!-- Tela de Login -->
+    <string name="login_screen_title">Login</string>
+    <string name="login_button_text">Entrar</string>
+    <string name="login_button_content_description">Entrar no aplicativo</string>
+    <string name="login_navigation_to_register">Não tem uma conta? Cadastre-se</string>
+    <string name="login_error_invalid_credentials">E-mail ou senha inválidos</string>
+    <string name="login_error_all_fields_required">Por favor, preencha todos os campos</string>
+    <string name="login_error_generic">Um erro inesperado ocorreu. Por favor, tente novamente</string>
+    <string name="login_success_message">Login realizado com sucesso!</string>
+
+    <!-- Tela de Registro -->
+    <string name="register_screen_title">Criar Conta</string>
+    <string name="register_button_text">Cadastrar</string>
+    <string name="register_error_name_required">Nome não pode estar vazio</string>
+    <string name="register_error_email_required">E-mail não pode estar vazio</string>
+    <string name="register_error_password_required">Senha não pode estar vazia</string>
+    <string name="register_error_all_fields_required">Todos os campos e a foto são obrigatórios</string>
+    <string name="register_error_email_exists">Este e-mail já está em uso</string>
+    <string name="register_error_generic">Ocorreu um erro inesperado. Tente novamente</string>
+    <string name="register_error_invalid_email">Por favor, insira um e-mail válido</string>
+    <string name="register_error_password_too_short">A senha deve ter pelo menos 3 caracteres</string>
+    <string name="register_snackbar_success">Cadastro realizado com sucesso!</string>
+
+    <!-- Seleção de Foto -->
+    <string name="photo_image_content_desc">Selecionar foto de perfil</string>
+    <string name="photo_dialog_title_source">Escolher uma fonte</string>
+    <string-array name="photo_source_options">
+        <item>Tirar Foto</item>
+        <item>Escolher da Galeria</item>
+    </string-array>
+    <string name="photo_error_preparing_camera">Erro ao preparar a câmera</string>
+    <string name="photo_error_no_camera_permission">Permissão da câmera negada</string>
+    <string name="photo_error_saving_image">Erro ao salvar a imagem</string>
+
+    <!-- Menu de Navegação Inferior -->
+    <string name="main_bottom_nav_tasks">Tarefas</string>
+    <string name="main_bottom_nav_profile">Perfil</string>
+
+    <!-- Tela de Lista de Tarefas -->
+    <string name="task_list_text_empty">Nenhuma tarefa ainda!</string>
+    <string name="task_list_fab_content_desc">Adicionar nova tarefa</string>
+    <plurals name="task_list_snackbar_points_gain">
+        <item quantity="one">+%d ponto!</item>
+        <item quantity="many">+%d pontos!</item>
+        <item quantity="other">+%d pontos!</item>
+    </plurals>
+    <plurals name="task_list_snackbar_streak_bonus_message">
+        <item quantity="one">(Streak de %d dia!)</item>
+        <item quantity="many">(Streak de %d dias!)</item>
+        <item quantity="other">(Streak de %d dias!)</item>
+    </plurals>
+    <string name="task_list_snackbar_task_deleted">Tarefa excluída!</string>
+    <string name="task_list_item_delete_content_desc">Excluir tarefa</string>
+    <string name="task_list_item_due_date_format">Vencimento: %1$s às %2$s</string>
+
+    <!-- Tela de Adição/Edição de Tarefa -->
+    <string name="task_form_add_title">Nova Tarefa</string>
+    <string name="task_form_edit_title">Editar Tarefa</string>
+    <string name="task_form_label_due_date">Selecionar data de vencimento</string>
+    <string name="task_form_label_time">Selecionar horário</string>
+    <string name="task_form_button_save">Salvar Tarefa</string>
+    <string name="task_form_error_title_required">O título da tarefa é obrigatório.</string>
+    <string name="task_form_snackbar_add_success">Tarefa salva!</string>
+    <string name="task_form_snackbar_edit_success">Tarefa atualizada!</string>
+    <string name="task_form_snackbar_add_error">Erro ao salvar a tarefa</string>
+    <string name="task_form_difficulty_label">Dificuldade</string>
+    <string name="task_form_difficulty_easy">Fácil</string>
+    <string name="task_form_difficulty_medium">Médio</string>
+    <string name="task_form_difficulty_hard">Difícil</string>
+
+    <!-- Diálogo de Confirmação de Exclusão -->
+    <string name="dialog_confirm_delete_title">Confirmar Exclusão</string>
+    <string name="dialog_confirm_delete_message">Tem certeza de que deseja excluir esta tarefa? Esta ação não poderá ser desfeita.</string>
+
+    <!-- Tela de Perfil -->
+    <string name="profile_text_score_format">Pontuação: %1$d</string>
+    <string name="profile_image_content_desc">Imagem de perfil do usuário</string>
+    <string name="profile_button_edit_content_desc">Editar Perfil</string>
+    <string name="profile_button_logout">Sair</string>
+
+    <!-- Tela de Edição de Perfil -->
+    <string name="edit_profile_screen_title">Editar Perfil</string>
+    <string name="edit_profile_error_name_required">O nome não pode estar vazio</string>
+    <string name="edit_profile_error_email_required">O e-mail não pode estar vazio</string>
+    <string name="edit_profile_snackbar_error_email_exists">E-mail já está em uso</string>
+    <string name="edit_profile_error_invalid_email">Por favor, insira um e-mail válido</string>
+    <string name="edit_profile_snackbar_error_verifying_email">Erro ao verificar o e-mail</string>
+    <string name="edit_profile_snackbar_success">Perfil Atualizado!</string>
+    <string name="edit_profile_error_saving_image">Erro ao salvar nova imagem</string>
+
+    <!-- Notificações -->
+    <string name="notification_channel_name">Lembretes de Tarefa</string>
+    <string name="notification_channel_description">Canal para notificações de prazos de tarefas</string>
+    <string name="notification_title">Prazo da Tarefa!</string>
+    <string name="notification_text">Sua tarefa %1$s está vencendo</string>
+    <string name="notification_error_no_permission">Sem permissão, os lembretes de tarefa não funcionarão</string>
+
+    <!-- Testes -->
+    <string name="testing_notification_allow_button">Permitir</string>
+</resources>

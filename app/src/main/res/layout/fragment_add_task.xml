@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.tasks.AddTaskFragment">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="24dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="24dp" />
+
+    <TextView
+        android:id="@+id/text_view_add_task_title"
+        style="@style/Widget.TaskHero.TextView"
+        android:layout_marginTop="24dp"
+        android:text="@string/task_form_add_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/text_input_layout_title"
+        style="@style/Widget.TaskHero.TextInputLayout"
+        android:hint="@string/common_label_title"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toBottomOf="@id/text_view_add_task_title"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_task_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapWords"
+            android:minHeight="@dimen/touch_target_minimum_size" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/text_input_layout_description"
+        style="@style/Widget.TaskHero.TextInputLayout"
+        android:hint="@string/common_label_description"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toBottomOf="@id/text_input_layout_title"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_text_task_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences"
+            android:minLines="3" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/text_view_difficulty_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/task_form_difficulty_label"
+        android:textColor="?attr/colorOnSurface"
+        app:layout_constraintStart_toStartOf="@id/text_input_layout_description"
+        app:layout_constraintTop_toBottomOf="@id/text_input_layout_description" />
+
+    <RadioGroup
+        android:id="@+id/radio_group_difficulty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="@id/text_input_layout_description"
+        app:layout_constraintStart_toStartOf="@id/text_input_layout_description"
+        app:layout_constraintTop_toBottomOf="@id/text_view_difficulty_label"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size">
+
+        <RadioButton
+            android:id="@+id/radio_button_easy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/task_form_difficulty_easy" />
+
+        <RadioButton
+            android:id="@+id/radio_button_medium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:checked="true"
+            android:text="@string/task_form_difficulty_medium" />
+
+        <RadioButton
+            android:id="@+id/radio_button_hard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/task_form_difficulty_hard" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/text_view_select_date"
+        style="@style/Widget.TaskHero.TextView"
+        android:background="?attr/editTextBackground"
+        android:gravity="start"
+        android:text="@string/task_form_label_due_date"
+        android:textSize="16sp"
+        app:drawableEndCompat="@drawable/ic_calendar"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toBottomOf="@id/radio_group_difficulty"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size" />
+
+    <TextView
+        android:id="@+id/text_view_select_time"
+        style="@style/Widget.TaskHero.TextView"
+        android:layout_height="wrap_content"
+        android:background="?attr/editTextBackground"
+        android:gravity="start"
+        android:text="@string/task_form_label_time"
+        android:textSize="16sp"
+        app:drawableEndCompat="@drawable/ic_time"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintTop_toBottomOf="@id/text_view_select_date"
+        app:layout_constraintWidth_max="@dimen/touch_target_maximum_size" />
+
+    <Button
+        android:id="@+id/button_save_task"
+        style="@style/Widget.TaskHero.Button"
+        android:layout_marginBottom="24dp"
+        android:text="@string/task_form_button_save"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/guideline_end"
+        app:layout_constraintStart_toStartOf="@id/guideline_start"
+        app:layout_constraintWidth_max="@dimen/button_touch_target_maximum_size" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
